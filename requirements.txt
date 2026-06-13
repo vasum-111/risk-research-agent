@@ -1,0 +1,29 @@
+# LangGraph & LangChain
+langgraph>=0.1.0
+langchain>=0.2.0
+langchain-openai>=0.1.0
+openai>=1.30.0
+
+# Web search
+tavily-python>=0.3.0
+duckduckgo-search>=6.0.0  # free fallback
+
+# SEC data
+requests>=2.32.0
+
+# UI
+streamlit>=1.35.0
+
+# Data
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.9.0
+
+# Storage
+sqlite3  # built-in
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0
